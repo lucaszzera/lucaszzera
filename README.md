@@ -13,13 +13,13 @@ Atualmente, estou fortalecendo minha base em programação por meio de estudos e
 - **Interesses:** aplicações web, APIs, lógica de programação e modelagem de dados.
 - **Experiência complementar:** suporte técnico, MySQL, integrações e implantação de sistemas.
 
-## Tecnologias em estudo
+## Tecnologias e conhecimentos
 
 <div>
   <img alt="Java" src="https://img.shields.io/badge/Java-em%20estudo-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-em%20estudo-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-em%20estudo-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-em%20estudo-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-dom%C3%ADnio-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-dom%C3%ADnio-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </div>
 
 **Ferramentas:** Git · GitHub · VS Code · MySQL
