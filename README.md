@@ -26,18 +26,30 @@ Atualmente, estou fortalecendo minha base em programação por meio de estudos e
 
 ## Projetos
 
-Estou organizando meus repositórios para documentar melhor cada projeto, explicar as tecnologias utilizadas e registrar minha evolução prática.
+### Projetos em destaque
 
-- [programming](https://github.com/lucaszzera/programming) — projeto Java com interface gráfica para cálculo de IMC.
+- **[IT Support Toolkit](https://github.com/lucaszzera/IT-Support-Toolkit)** — ferramenta em PowerShell para diagnóstico e manutenção assistida de computadores Windows. Gera relatórios HTML por equipamento e prioriza auditoria em modo somente leitura, com reparos opcionais selecionados pelo usuário.
 
-> Novos projetos serão adicionados conforme forem desenvolvidos e documentados.
+- **[Dashboard de Controle de Sinistros](https://github.com/lucaszzera/dashboard-controle-sinistros)** — projeto de análise operacional desenvolvido com Python, pandas, Matplotlib e Excel. Apresenta indicadores, distribuição por categorias e regiões, evolução mensal e acompanhamento de status. Utiliza uma base sintética de 2.000 registros, criada exclusivamente para fins de estudo e portfólio.
+
+- **[Calculadora de IMC em Java](https://github.com/lucaszzera/programming)** — aplicação desktop desenvolvida com Java e Java Swing para cálculo e classificação do Índice de Massa Corporal.
+
+- **Site institucional — MR Documental** — desenvolvimento de um site responsivo em HTML, CSS e JavaScript, com apresentação institucional, serviços, área de atendimento a seguradoras e formulário de contato. Projeto profissional mantido em repositório privado.
 
 ## GitHub
 
-<div>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lucaszzera&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub de Lucas" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucaszzera&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
+Acompanhe meus repositórios, projetos e evolução na área de tecnologia.
+
+<div align="center">
+  <a href="https://github.com/lucaszzera">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=lucaszzera&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estatísticas gerais do GitHub de Lucas Silva" />
+  </a>
+  <a href="https://github.com/lucaszzera?tab=repositories">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucaszzera&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Principais linguagens dos repositórios públicos de Lucas Silva" />
+  </a>
 </div>
+
+**Acesse:** [meus repositórios](https://github.com/lucaszzera?tab=repositories) · [meu perfil](https://github.com/lucaszzera)
 
 ## Vamos nos conectar?
 
